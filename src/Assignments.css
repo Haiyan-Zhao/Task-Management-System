@@ -1,0 +1,10 @@
+.assignments-title {
+    margin: 0.5rem 0rem;
+    text-align: left;
+}
+
+
+.assignments,
+.assignments-list {
+    margin-bottom: 2rem;
+}

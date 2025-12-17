@@ -1,0 +1,82 @@
+.form-title {
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+.notice {
+    color: red;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+.add-form {
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 0.5rem;
+}
+
+.form-label,
+.form-label-opitonal {
+    display: block;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+.form-label::after {
+    content: " *";
+    color: #dc3545;
+}
+
+.add-input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+}
+
+
+.add-input:hover,
+.add-input:focus-within {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.1);
+}
+
+
+.add-button {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.5em 1em;
+    border: none;
+    border-radius: 0.5rem;
+
+    font-size: 1em;
+    font-weight: bold;
+    background-color: #4CAF50;
+    color: white;
+
+
+    cursor: pointer;
+}
+
+.add-button:hover,
+.add-button:focus-within {
+    background-color: green;
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .add-button {
+        transition: background-color 0.3s;
+    }
+
+}

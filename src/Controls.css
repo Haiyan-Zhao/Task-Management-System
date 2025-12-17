@@ -1,0 +1,66 @@
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.controls button {
+    padding: 0.5rem 1rem;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.controls button:hover,
+.controls button:focus-within {
+    transform: translateY(-1px);
+}
+
+.controls__logout {
+    background-color: #ef4444;
+    color: white;
+}
+
+.controls__logout:hover,
+.controls__logout:focus-within {
+    background-color: red;
+}
+
+.controls__refresh {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.controls__refresh:hover,
+.controls__refresh:focus-within {
+    background-color: blue;
+    ;
+}
+
+.controls__stats {
+    background-color: #10b981;
+    color: white;
+}
+
+.controls__stats:hover,
+.controls__stats:focus-within {
+    background-color: green;
+}
+
+
+@media (max-width: 640px) {
+    .controls {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .controls button {
+        width: 100%;
+    }
+}

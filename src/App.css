@@ -1,0 +1,66 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  margin: 3rem;
+  padding: 3rem;
+
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  background-color: #DEE4D9;
+}
+
+.main {
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.login-register-transfer {
+  margin-top: 2rem;
+  border: none;
+
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: underline;
+
+  color: blue;
+
+  transition: none;
+
+  cursor: pointer;
+
+}
+
+
+.login-register-transfer:hover,
+.login-register-transfer:focus-within {
+  color: red;
+  text-decoration: none;
+}
+
+.login-header {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.login-title {
+  margin-bottom: 1rem;
+
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+
+  .ogin-register-transfer {
+    transition: color 0.3s;
+  }
+
+}

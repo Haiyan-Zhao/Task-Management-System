@@ -1,0 +1,72 @@
+.assignment__label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.assignment__input {
+    width: 1.1rem;
+    height: 1.1rem;
+    cursor: pointer;
+}
+
+.assignment__text {
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+
+.assignment__text--complete {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.assignment__details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin: 0.5rem 0rem;
+    padding: 0.5rem;
+    border-radius: 4px;
+
+    background-color: #f8f9fa;
+}
+
+.detail-name {
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #e0e0e0;
+
+    font-size: 0.9rem;
+    color: #666;
+    background-color: #fff;
+}
+
+
+.assignment__delete {
+    margin-left: auto;
+    padding: 0.5rem;
+    border: none;
+
+    background: none;
+    font-size: 1rem;
+
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+
+    cursor: pointer;
+}
+
+.assignment__delete:hover,
+.assignment__delete:focus-within {
+    opacity: 1;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .assignment__text {
+        transition: none;
+    }
+
+}

@@ -1,0 +1,21 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0rem;
+  padding: 0rem;
+}
+
+html,
+body {
+  height: 100%;
+
+  display: grid;
+  place-items: center;
+
+  background-color: #d6ddec;
+  color: black;
+
+  font-family: sans-serif;
+  line-height: 1.6;
+}
